@@ -1,0 +1,11 @@
+{
+  "chainId": 99901,
+  "deployBlock": 19125048,
+  "owner": "0xfa322Ac8593d4aC4FB25F65B9552758ebE77c1eE",
+  "treasury": "0xfa322Ac8593d4aC4FB25F65B9552758ebE77c1eE",
+  "PawnFeeVault": "0xEe4BB510233332e9928113904150355c901bE712",
+  "Pawn": "0x0A9C130826AdA275f4c51839a361557B15eEcA32",
+  "feeBps": 100,
+  "creatorShareBps": 5000,
+  "token": ""
+}

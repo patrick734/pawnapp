@@ -11,15 +11,15 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    pawn: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    pawn: "0x0A9C130826AdA275f4c51839a361557B15eEcA32" as `0x${string}` | "",
+    feeVault: "0xEe4BB510233332e9928113904150355c901bE712" as `0x${string}` | "",
     /** The $PAWN token, once launched on Montra. */
     token: "" as `0x${string}` | "",
     /** Oracle (oracle-app), read for each coin's spot price from its Montra pool. Empty = prices aren't shown. */
     oracle: "0xB6be33897B40B163753Ea0076ECf0c191Dd89C20" as `0x${string}` | "",
   },
   /** Block Pawn was deployed at. */
-  deployBlock: 0,
+  deployBlock: 19125048,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {
